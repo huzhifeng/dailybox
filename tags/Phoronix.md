@@ -1,3 +1,6 @@
+## 20261128
+- [Phoronix](https://www.phoronix.com/) | [SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances](https://www.phoronix.com/news/SquashFS-AI-Patches)
+
 ## 20261127
 - [Phoronix](https://www.phoronix.com/) | [GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC](https://www.phoronix.com/review/gmktec-evo-x2)
 

@@ -1,3 +1,6 @@
+## 20261128
+- [LibHunt](https://www.libhunt.com/) | [schemaorg](https://www.libhunt.com/r/schemaorg)
+
 ## 20261126
 - [LibHunt](https://www.libhunt.com/) | [agents.md](https://www.libhunt.com/r/agents.md)
 

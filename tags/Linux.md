@@ -1,3 +1,7 @@
+## 20261128
+- [Phoronix](https://www.phoronix.com/) | [SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances](https://www.phoronix.com/news/SquashFS-AI-Patches)
+- [9to5Linux](https://9to5linux.com/) | [NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3](https://9to5linux.com/nixos-26-11-zokor-released-with-gnome-51-kde-plasma-6-8-and-linux-7-3)
+
 ## 20261127
 - [Phoronix](https://www.phoronix.com/) | [GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC](https://www.phoronix.com/review/gmktec-evo-x2)
 - [9to5Linux](https://9to5linux.com/) | [digiKam 9.2 Photo Manager Adds Support for New Sony and Canon Cameras](https://9to5linux.com/digikam-9-2-photo-manager-adds-support-for-new-sony-and-canon-cameras)

@@ -1,3 +1,10 @@
+## 20261128
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-27](https://www.daemonology.net/hn-daily/2026-11-27.html)
+- [Top Hacker News](https://www.tophn.co/) | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-11-29 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-11-29-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-11-22](https://hacker-podcast.agi.li/episode/2026-11-22)
+- [Hacker News](https://news.ycombinator.com/front) | [The importance of understanding what the fuck is going on](https://news.ycombinator.com/item?id=50682381)
+
 ## 20261127
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-26](https://www.daemonology.net/hn-daily/2026-11-26.html)
 - [Top Hacker News](https://www.tophn.co/) | [Claude sabotaging SOTA ML research tasks](https://twitter.com/RealAstropulse/status/2126119408997466389)

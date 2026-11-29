@@ -1,3 +1,6 @@
+## 20261128
+- [It's FOSS](https://itsfoss.com/) | [Swiss Developer Built This Open Source App to Help His Wife Schedule Staff With AI](https://feed.itsfoss.com/link/24361/17542521/klacks-overview)
+
 ## 20261127
 - [It's FOSS](https://itsfoss.com/) | [A Better Black Friday Gift: Linux Foundation Certifications at Up to 65% Off](https://feed.itsfoss.com/link/24361/17541993/lf-cyber-monday-offer-26)
 
