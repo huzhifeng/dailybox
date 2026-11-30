@@ -1,3 +1,6 @@
+## 20261129
+- [LibHunt](https://www.libhunt.com/) | [shirudo](https://www.libhunt.com/r/shirudo)
+
 ## 20261128
 - [LibHunt](https://www.libhunt.com/) | [schemaorg](https://www.libhunt.com/r/schemaorg)
 

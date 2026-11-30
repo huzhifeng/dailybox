@@ -1,3 +1,6 @@
+## 20261129
+- [It's FOSS](https://itsfoss.com/) | [20 Classic and Retro-Themed Games You Can Play on Linux](https://feed.itsfoss.com/link/24361/17543091/retro-games-linux)
+
 ## 20261128
 - [It's FOSS](https://itsfoss.com/) | [Swiss Developer Built This Open Source App to Help His Wife Schedule Staff With AI](https://feed.itsfoss.com/link/24361/17542521/klacks-overview)
 

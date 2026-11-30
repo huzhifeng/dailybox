@@ -1,3 +1,7 @@
+## 20261129
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc5 Released: "Another Huge RC" With All The AI Activity](https://www.phoronix.com/news/Linux-7.4-rc5-Released)
+- [9to5Linux](https://9to5linux.com/) | [Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor](https://9to5linux.com/marknote-1-7-wysiwyg-note-taking-app-brings-a-revamped-rich-text-editor)
+
 ## 20261128
 - [Phoronix](https://www.phoronix.com/) | [SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances](https://www.phoronix.com/news/SquashFS-AI-Patches)
 - [9to5Linux](https://9to5linux.com/) | [NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3](https://9to5linux.com/nixos-26-11-zokor-released-with-gnome-51-kde-plasma-6-8-and-linux-7-3)

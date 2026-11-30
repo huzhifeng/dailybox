@@ -1,3 +1,10 @@
+## 20261129
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-28](https://www.daemonology.net/hn-daily/2026-11-28.html)
+- [Top Hacker News](https://www.tophn.co/) | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-11-30 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-11-30-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-11-29](https://hacker-podcast.agi.li/episode/2026-11-29)
+- [Hacker News](https://news.ycombinator.com/front) | [Claude and I found a dwarf planet candidate](https://news.ycombinator.com/item?id=50693649)
+
 ## 20261128
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-27](https://www.daemonology.net/hn-daily/2026-11-27.html)
 - [Top Hacker News](https://www.tophn.co/) | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)

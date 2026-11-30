@@ -1,3 +1,6 @@
+## 20261129
+- [9to5Linux](https://9to5linux.com/) | [Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor](https://9to5linux.com/marknote-1-7-wysiwyg-note-taking-app-brings-a-revamped-rich-text-editor)
+
 ## 20261128
 - [9to5Linux](https://9to5linux.com/) | [NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3](https://9to5linux.com/nixos-26-11-zokor-released-with-gnome-51-kde-plasma-6-8-and-linux-7-3)
 
