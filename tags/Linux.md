@@ -1,3 +1,7 @@
+## 20261201
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.5 To Introduce An In-Kernel QUIC Implementation](https://www.phoronix.com/news/Linux-7.5-Networking-QUIC)
+- [9to5Linux](https://9to5linux.com/) | [OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities](https://9to5linux.com/openssl-4-1-1-is-out-as-a-security-patch-release-addressing-16-vulnerabilities)
+
 ## 20261129
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc5 Released: "Another Huge RC" With All The AI Activity](https://www.phoronix.com/news/Linux-7.4-rc5-Released)
 - [9to5Linux](https://9to5linux.com/) | [Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor](https://9to5linux.com/marknote-1-7-wysiwyg-note-taking-app-brings-a-revamped-rich-text-editor)

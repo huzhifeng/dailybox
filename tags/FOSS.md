@@ -1,3 +1,6 @@
+## 20261201
+- [It's FOSS](https://itsfoss.com/) | [Build Your Own Website or App in Minutes With Puter's AI Builder](https://feed.itsfoss.com/link/24361/17546789/puter-builder)
+
 ## 20261129
 - [It's FOSS](https://itsfoss.com/) | [20 Classic and Retro-Themed Games You Can Play on Linux](https://feed.itsfoss.com/link/24361/17543091/retro-games-linux)
 

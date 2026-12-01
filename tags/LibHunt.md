@@ -1,3 +1,6 @@
+## 20261201
+- [LibHunt](https://www.libhunt.com/) | [heretic](https://www.libhunt.com/r/heretic)
+
 ## 20261129
 - [LibHunt](https://www.libhunt.com/) | [shirudo](https://www.libhunt.com/r/shirudo)
 

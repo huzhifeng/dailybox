@@ -1,3 +1,6 @@
+## 20261201
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.5 To Introduce An In-Kernel QUIC Implementation](https://www.phoronix.com/news/Linux-7.5-Networking-QUIC)
+
 ## 20261129
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc5 Released: "Another Huge RC" With All The AI Activity](https://www.phoronix.com/news/Linux-7.4-rc5-Released)
 

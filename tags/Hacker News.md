@@ -1,3 +1,10 @@
+## 20261201
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-30](https://www.daemonology.net/hn-daily/2026-11-30.html)
+- [Top Hacker News](https://www.tophn.co/) | [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-01 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-01-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-11-28](https://hacker-podcast.agi.li/episode/2026-11-28)
+- [Hacker News](https://news.ycombinator.com/front) | [Advent of Code 2026](https://news.ycombinator.com/item?id=50714945)
+
 ## 20261129
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-28](https://www.daemonology.net/hn-daily/2026-11-28.html)
 - [Top Hacker News](https://www.tophn.co/) | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
