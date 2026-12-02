@@ -1,3 +1,6 @@
+## 20261202
+- [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #12: Too Small to Think, Too Big to Run](https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12)
+
 ## 20261201
 - [It's FOSS](https://itsfoss.com/) | [Build Your Own Website or App in Minutes With Puter's AI Builder](https://feed.itsfoss.com/link/24361/17546789/puter-builder)
 

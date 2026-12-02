@@ -1,3 +1,6 @@
+## 20261202
+- [Phoronix](https://www.phoronix.com/) | [Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs](https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish)
+
 ## 20261201
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.5 To Introduce An In-Kernel QUIC Implementation](https://www.phoronix.com/news/Linux-7.5-Networking-QUIC)
 

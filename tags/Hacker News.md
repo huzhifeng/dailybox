@@ -1,3 +1,10 @@
+## 20261202
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-01](https://www.daemonology.net/hn-daily/2026-12-01.html)
+- [Top Hacker News](https://www.tophn.co/) | [NSA Advises Immediate Transition to Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-02 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-02-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-01](https://hacker-podcast.agi.li/episode/2026-12-01)
+- [Hacker News](https://news.ycombinator.com/front) | [NSA advises immediate transition to post-quantum cryptography](https://news.ycombinator.com/item?id=50730738)
+
 ## 20261201
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-11-30](https://www.daemonology.net/hn-daily/2026-11-30.html)
 - [Top Hacker News](https://www.tophn.co/) | [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)

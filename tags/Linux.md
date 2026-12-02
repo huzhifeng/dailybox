@@ -1,3 +1,7 @@
+## 20261202
+- [Phoronix](https://www.phoronix.com/) | [Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs](https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish)
+- [9to5Linux](https://9to5linux.com/) | [Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton](https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton)
+
 ## 20261201
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.5 To Introduce An In-Kernel QUIC Implementation](https://www.phoronix.com/news/Linux-7.5-Networking-QUIC)
 - [9to5Linux](https://9to5linux.com/) | [OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities](https://9to5linux.com/openssl-4-1-1-is-out-as-a-security-patch-release-addressing-16-vulnerabilities)

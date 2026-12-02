@@ -1,3 +1,6 @@
+## 20261202
+- [LibHunt](https://www.libhunt.com/) | [inspector](https://www.libhunt.com/r/inspector)
+
 ## 20261201
 - [LibHunt](https://www.libhunt.com/) | [heretic](https://www.libhunt.com/r/heretic)
 

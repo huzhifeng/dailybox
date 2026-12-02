@@ -1,3 +1,6 @@
+## 20261202
+- [9to5Linux](https://9to5linux.com/) | [Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton](https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton)
+
 ## 20261201
 - [9to5Linux](https://9to5linux.com/) | [OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities](https://9to5linux.com/openssl-4-1-1-is-out-as-a-security-patch-release-addressing-16-vulnerabilities)
 
