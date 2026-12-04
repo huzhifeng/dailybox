@@ -1,3 +1,6 @@
+## 20261203
+- [9to5Linux](https://9to5linux.com/) | [HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS](https://9to5linux.com/hp-linux-imaging-and-printing-hplip-3-26-10-adds-support-for-ubuntu-26-04-lts)
+
 ## 20261202
 - [9to5Linux](https://9to5linux.com/) | [Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton](https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton)
 

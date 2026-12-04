@@ -1,3 +1,6 @@
+## 20261203
+- [Phoronix](https://www.phoronix.com/) | [OpenZFS 2.4.5 Released With Support For Linux 7.3](https://www.phoronix.com/news/OpenZFS-2.4.5-Released)
+
 ## 20261202
 - [Phoronix](https://www.phoronix.com/) | [Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs](https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish)
 
