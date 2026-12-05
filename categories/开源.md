@@ -1,3 +1,6 @@
+## 20261204
+- [It's FOSS](https://itsfoss.com/) | [Logitech Won’t Bring G HUB to Linux, So I Chose This Open Source Alternative](https://feed.itsfoss.com/link/24361/17556232/openmouse)
+
 ## 20261203
 - [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49)
 

@@ -1,3 +1,7 @@
+## 20261204
+- [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc1 Released Following Last Minute Changes](https://www.phoronix.com/news/Wine-12.0-rc1-Released)
+- [9to5Linux](https://9to5linux.com/) | [TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display](https://9to5linux.com/tuxedo-launches-infinitybook-pro-14-gen11-amd-only-linux-laptop-with-3k-display)
+
 ## 20261203
 - [Phoronix](https://www.phoronix.com/) | [OpenZFS 2.4.5 Released With Support For Linux 7.3](https://www.phoronix.com/news/OpenZFS-2.4.5-Released)
 - [9to5Linux](https://9to5linux.com/) | [HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS](https://9to5linux.com/hp-linux-imaging-and-printing-hplip-3-26-10-adds-support-for-ubuntu-26-04-lts)

@@ -1,37 +1,31 @@
-# Daily Box 20261203
+# Daily Box 20261204
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49)
+- [It's FOSS](https://itsfoss.com/) | [Logitech Won’t Bring G HUB to Linux, So I Chose This Open Source Alternative](https://feed.itsfoss.com/link/24361/17556232/openmouse)
 
 ## 产品
 - [GitHub Trending](https://github.com/trending?since=daily) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-- [LibHunt](https://www.libhunt.com/) | [mishe-tauftauf](https://www.libhunt.com/r/mishe-tauftauf)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [OpenZFS 2.4.5 Released With Support For Linux 7.3](https://www.phoronix.com/news/OpenZFS-2.4.5-Released)
-- [9to5Linux](https://9to5linux.com/) | [HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS](https://9to5linux.com/hp-linux-imaging-and-printing-hplip-3-26-10-adds-support-for-ubuntu-26-04-lts)
-- [每日环球视野](https://idai.ly/) | [December 3, 2026](http://m.idai.ly/se/a193iG?1796256000)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-02](https://www.daemonology.net/hn-daily/2026-12-02.html)
-- [Top Hacker News](https://www.tophn.co/) | [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-04 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-04-HackerNews/)
-- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-03](https://hacker-podcast.agi.li/episode/2026-12-03)
-- [Hacker News](https://news.ycombinator.com/front) | [NixOS 26.11](https://news.ycombinator.com/item?id=50751083)
-
-## 漫游
-- [博友圈](https://www.boyouquan.com/home) | [我剑也未尝不利：半岁碎记](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Ftch.cool%2Farchives%2FNfWnKBd6)
+- [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc1 Released Following Last Minute Changes](https://www.phoronix.com/news/Wine-12.0-rc1-Released)
+- [9to5Linux](https://9to5linux.com/) | [TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display](https://9to5linux.com/tuxedo-launches-infinitybook-pro-14-gen11-amd-only-linux-laptop-with-3k-display)
+- [每日环球视野](https://idai.ly/) | [December 4, 2026](http://m.idai.ly/se/a193iG?1796342400)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-03](https://www.daemonology.net/hn-daily/2026-12-03.html)
+- [Top Hacker News](https://www.tophn.co/) | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-05 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-05-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-04](https://hacker-podcast.agi.li/episode/2026-12-04)
+- [Hacker News](https://news.ycombinator.com/front) | [I just heard from a reliable source that ECC P-256 was broken](https://news.ycombinator.com/item?id=50767100)
 
 ## 日报
-- [派早报](https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5) | [派早报：微信适配液态玻璃和 iPhone Duo 等](https://sspai.com/post/119998)
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机](https://www.ifanr.com/1698418)
-- [极客早知道](https://www.geekpark.net/column/74) | [MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道](https://www.geekpark.net/news/374873)
+- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837)
+- [极客早知道](https://www.geekpark.net/column/74) | [传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道](https://www.geekpark.net/news/374930)
 
 ## 语录
-- "一别如斯，落尽梨花月又西。" - 纳兰性德 《采桑子·当时错》
-- "留连光景惜朱颜，黄昏独倚阑。" - 李煜 《阮郎归·呈郑王十二弟》
-- "Three things cannot be long hidden: the sun, the moon, and the truth." - The Buddha
+- "仙人琪树白无色，王母桃花小不香。" - 白居易 《牡丹芳》
+- "See the positive side, the potential, and make an effort." - Dalai Lama
 
 ## 更多
-- [前一天](archives/daily-box-20261202.md)
-- [后一天](archives/daily-box-20261204.md)
+- [前一天](archives/daily-box-20261203.md)
+- [后一天](archives/daily-box-20261205.md)
 
 EOF

@@ -1,3 +1,6 @@
+## 20261204
+- [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc1 Released Following Last Minute Changes](https://www.phoronix.com/news/Wine-12.0-rc1-Released)
+
 ## 20261203
 - [Phoronix](https://www.phoronix.com/) | [OpenZFS 2.4.5 Released With Support For Linux 7.3](https://www.phoronix.com/news/OpenZFS-2.4.5-Released)
 
