@@ -1,3 +1,7 @@
+## 20261205
+- [Phoronix](https://www.phoronix.com/) | [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](https://www.phoronix.com/news/Vino-Driver-Redacted-Back)
+- [9to5Linux](https://9to5linux.com/) | [Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition](https://9to5linux.com/parrot-os-7-5-security-focused-distro-released-with-hyprland-edition)
+
 ## 20261204
 - [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc1 Released Following Last Minute Changes](https://www.phoronix.com/news/Wine-12.0-rc1-Released)
 - [9to5Linux](https://9to5linux.com/) | [TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display](https://9to5linux.com/tuxedo-launches-infinitybook-pro-14-gen11-amd-only-linux-laptop-with-3k-display)

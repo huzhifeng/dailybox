@@ -1,3 +1,6 @@
+## 20261205
+- [LibHunt](https://www.libhunt.com/) | [FreeHand](https://www.libhunt.com/r/FreeHand)
+
 ## 20261203
 - [LibHunt](https://www.libhunt.com/) | [mishe-tauftauf](https://www.libhunt.com/r/mishe-tauftauf)
 

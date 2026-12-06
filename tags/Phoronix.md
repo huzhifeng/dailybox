@@ -1,3 +1,6 @@
+## 20261205
+- [Phoronix](https://www.phoronix.com/) | [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](https://www.phoronix.com/news/Vino-Driver-Redacted-Back)
+
 ## 20261204
 - [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc1 Released Following Last Minute Changes](https://www.phoronix.com/news/Wine-12.0-rc1-Released)
 

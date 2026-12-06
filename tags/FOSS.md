@@ -1,3 +1,6 @@
+## 20261205
+- [It's FOSS](https://itsfoss.com/) | [This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders](https://feed.itsfoss.com/link/24361/17557784/una-gps-watch-builders)
+
 ## 20261204
 - [It's FOSS](https://itsfoss.com/) | [Logitech Won’t Bring G HUB to Linux, So I Chose This Open Source Alternative](https://feed.itsfoss.com/link/24361/17556232/openmouse)
 

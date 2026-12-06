@@ -1,3 +1,10 @@
+## 20261205
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-04](https://www.daemonology.net/hn-daily/2026-12-04.html)
+- [Top Hacker News](https://www.tophn.co/) | [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-06 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-06-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-05](https://hacker-podcast.agi.li/episode/2026-12-05)
+- [Hacker News](https://news.ycombinator.com/front) | [Yes, P-256 is probably cooked](https://news.ycombinator.com/item?id=50775795)
+
 ## 20261204
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-03](https://www.daemonology.net/hn-daily/2026-12-03.html)
 - [Top Hacker News](https://www.tophn.co/) | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
