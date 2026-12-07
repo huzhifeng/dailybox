@@ -1,3 +1,6 @@
+## 20261206
+- [It's FOSS](https://itsfoss.com/) | [Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover](https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review)
+
 ## 20261205
 - [It's FOSS](https://itsfoss.com/) | [This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders](https://feed.itsfoss.com/link/24361/17557784/una-gps-watch-builders)
 

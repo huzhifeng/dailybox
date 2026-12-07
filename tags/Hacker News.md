@@ -1,3 +1,10 @@
+## 20261206
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-05](https://www.daemonology.net/hn-daily/2026-12-05.html)
+- [Top Hacker News](https://www.tophn.co/) | [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-07 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-07-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-06](https://hacker-podcast.agi.li/episode/2026-12-06)
+- [Hacker News](https://news.ycombinator.com/front) | [Claude now burns your own tokens preparing bug reports for Anthropic](https://news.ycombinator.com/item?id=50788769)
+
 ## 20261205
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-04](https://www.daemonology.net/hn-daily/2026-12-04.html)
 - [Top Hacker News](https://www.tophn.co/) | [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)

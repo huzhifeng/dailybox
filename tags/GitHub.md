@@ -1,3 +1,6 @@
+## 20261206
+- [GitHub Trending](https://github.com/trending?since=daily) | [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
 ## 20261205
 - [GitHub Trending](https://github.com/trending?since=daily) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 

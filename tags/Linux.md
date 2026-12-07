@@ -1,3 +1,7 @@
+## 20261206
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc6 Released With Plenty More AI Bug Fixes](https://www.phoronix.com/news/Linux-7.4-rc6)
+- [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026)
+
 ## 20261205
 - [Phoronix](https://www.phoronix.com/) | [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](https://www.phoronix.com/news/Vino-Driver-Redacted-Back)
 - [9to5Linux](https://9to5linux.com/) | [Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition](https://9to5linux.com/parrot-os-7-5-security-focused-distro-released-with-hyprland-edition)

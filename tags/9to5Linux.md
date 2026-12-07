@@ -1,3 +1,6 @@
+## 20261206
+- [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026)
+
 ## 20261205
 - [9to5Linux](https://9to5linux.com/) | [Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition](https://9to5linux.com/parrot-os-7-5-security-focused-distro-released-with-hyprland-edition)
 

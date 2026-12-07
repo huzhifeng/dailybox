@@ -1,3 +1,6 @@
+## 20261206
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc6 Released With Plenty More AI Bug Fixes](https://www.phoronix.com/news/Linux-7.4-rc6)
+
 ## 20261205
 - [Phoronix](https://www.phoronix.com/) | [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](https://www.phoronix.com/news/Vino-Driver-Redacted-Back)
 

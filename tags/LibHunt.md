@@ -1,3 +1,6 @@
+## 20261206
+- [LibHunt](https://www.libhunt.com/) | [TrueDraft CAD](https://www.libhunt.com/r/truedraft-cad)
+
 ## 20261205
 - [LibHunt](https://www.libhunt.com/) | [FreeHand](https://www.libhunt.com/r/FreeHand)
 
