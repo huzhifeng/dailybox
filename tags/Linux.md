@@ -1,3 +1,7 @@
+## 20261207
+- [Phoronix](https://www.phoronix.com/) | [Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs](https://www.phoronix.com/news/Dozens-Critical-Linux-Patches)
+- [9to5Linux](https://9to5linux.com/) | [IceWM 4.2 Lightweight Window Manager Released with Various Improvements](https://9to5linux.com/icewm-4-2-lightweight-window-manager-released-with-various-improvements)
+
 ## 20261206
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc6 Released With Plenty More AI Bug Fixes](https://www.phoronix.com/news/Linux-7.4-rc6)
 - [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026)

@@ -1,3 +1,6 @@
+## 20261207
+- [Phoronix](https://www.phoronix.com/) | [Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs](https://www.phoronix.com/news/Dozens-Critical-Linux-Patches)
+
 ## 20261206
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc6 Released With Plenty More AI Bug Fixes](https://www.phoronix.com/news/Linux-7.4-rc6)
 

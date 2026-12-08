@@ -1,3 +1,6 @@
+## 20261207
+- [It's FOSS](https://itsfoss.com/) | [Mozilla Is Fast-Tracking Post-Quantum Encryption in Firefox to Keep You Protected](https://feed.itsfoss.com/link/24361/17559683/firefox-post-quantum-nsa-advisory)
+
 ## 20261206
 - [It's FOSS](https://itsfoss.com/) | [Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover](https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review)
 

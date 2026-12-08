@@ -1,3 +1,6 @@
+## 20261207
+- [LibHunt](https://www.libhunt.com/) | [go-wind-admin](https://www.libhunt.com/r/go-wind-admin)
+
 ## 20261206
 - [LibHunt](https://www.libhunt.com/) | [TrueDraft CAD](https://www.libhunt.com/r/truedraft-cad)
 

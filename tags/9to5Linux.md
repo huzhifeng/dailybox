@@ -1,3 +1,6 @@
+## 20261207
+- [9to5Linux](https://9to5linux.com/) | [IceWM 4.2 Lightweight Window Manager Released with Various Improvements](https://9to5linux.com/icewm-4-2-lightweight-window-manager-released-with-various-improvements)
+
 ## 20261206
 - [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026)
 
