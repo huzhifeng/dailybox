@@ -1,3 +1,6 @@
+## 20261208
+- [It's FOSS](https://itsfoss.com/) | [Open Protocol Matrix Is Winning European Governments](https://feed.itsfoss.com/link/24361/17562327/matrix-winning-european-governments)
+
 ## 20261207
 - [It's FOSS](https://itsfoss.com/) | [Mozilla Is Fast-Tracking Post-Quantum Encryption in Firefox to Keep You Protected](https://feed.itsfoss.com/link/24361/17559683/firefox-post-quantum-nsa-advisory)
 

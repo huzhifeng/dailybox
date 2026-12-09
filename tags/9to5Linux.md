@@ -1,3 +1,6 @@
+## 20261208
+- [9to5Linux](https://9to5linux.com/) | [GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate](https://9to5linux.com/gnome-51-2-desktop-environment-improves-mutter-screen-capture-frame-rate)
+
 ## 20261207
 - [9to5Linux](https://9to5linux.com/) | [IceWM 4.2 Lightweight Window Manager Released with Various Improvements](https://9to5linux.com/icewm-4-2-lightweight-window-manager-released-with-various-improvements)
 

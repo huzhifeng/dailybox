@@ -1,3 +1,6 @@
+## 20261208
+- [Phoronix](https://www.phoronix.com/) | [Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues](https://www.phoronix.com/news/Linux-ternary-nospec)
+
 ## 20261207
 - [Phoronix](https://www.phoronix.com/) | [Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs](https://www.phoronix.com/news/Dozens-Critical-Linux-Patches)
 

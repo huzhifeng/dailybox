@@ -1,3 +1,6 @@
+## 20261208
+- [LibHunt](https://www.libhunt.com/) | [rushwind](https://www.libhunt.com/r/rushwind)
+
 ## 20261207
 - [LibHunt](https://www.libhunt.com/) | [go-wind-admin](https://www.libhunt.com/r/go-wind-admin)
 

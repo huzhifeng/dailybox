@@ -1,3 +1,9 @@
+## 20261208
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-07](https://www.daemonology.net/hn-daily/2026-12-07.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-09 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-09-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-08](https://hacker-podcast.agi.li/episode/2026-12-08)
+- [Hacker News](https://news.ycombinator.com/front) | [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://news.ycombinator.com/item?id=50813672)
+
 ## 20261207
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-06](https://www.daemonology.net/hn-daily/2026-12-06.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-08 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-08-HackerNews/)

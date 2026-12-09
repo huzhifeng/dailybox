@@ -1,3 +1,6 @@
+## 20261208
+- [GitHub Trending](https://github.com/trending?since=daily) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
 ## 20261207
 - [GitHub Trending](https://github.com/trending?since=daily) | [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
