@@ -1,3 +1,6 @@
+## 20261209
+- [Product Hunt](https://www.producthunt.com) | [AI Search Console by Writesonic](https://www.producthunt.com/products/writesonic-2)
+
 ## 20261104
 - [Product Hunt](https://www.producthunt.com) | [Clocknext](https://www.producthunt.com/products/clocknext)
 

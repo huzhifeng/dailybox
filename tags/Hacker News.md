@@ -1,3 +1,9 @@
+## 20261209
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-08](https://www.daemonology.net/hn-daily/2026-12-08.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-10 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-10-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-09](https://hacker-podcast.agi.li/episode/2026-12-09)
+- [Hacker News](https://news.ycombinator.com/front) | [Olo – A whole desktop for Linux, in the spirit of BeOS](https://news.ycombinator.com/item?id=50829167)
+
 ## 20261208
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-07](https://www.daemonology.net/hn-daily/2026-12-07.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-09 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-09-HackerNews/)

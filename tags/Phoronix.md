@@ -1,3 +1,6 @@
+## 20261209
+- [Phoronix](https://www.phoronix.com/) | [Zed Editor Splits Out Its GPUI Rust UI Framework](https://www.phoronix.com/news/Zed-Splits-Out-GPUI)
+
 ## 20261208
 - [Phoronix](https://www.phoronix.com/) | [Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues](https://www.phoronix.com/news/Linux-ternary-nospec)
 

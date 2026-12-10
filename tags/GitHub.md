@@ -1,3 +1,6 @@
+## 20261209
+- [GitHub Trending](https://github.com/trending?since=daily) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
 ## 20261208
 - [GitHub Trending](https://github.com/trending?since=daily) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 

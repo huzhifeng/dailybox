@@ -1,3 +1,6 @@
+## 20261209
+- [9to5Linux](https://9to5linux.com/) | [Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS](https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts)
+
 ## 20261208
 - [9to5Linux](https://9to5linux.com/) | [GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate](https://9to5linux.com/gnome-51-2-desktop-environment-improves-mutter-screen-capture-frame-rate)
 

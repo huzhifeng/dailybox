@@ -1,3 +1,6 @@
+## 20261209
+- [LibHunt](https://www.libhunt.com/) | [bips](https://www.libhunt.com/r/bips)
+
 ## 20261208
 - [LibHunt](https://www.libhunt.com/) | [rushwind](https://www.libhunt.com/r/rushwind)
 
