@@ -1,3 +1,6 @@
+## 20261210
+- [LibHunt](https://www.libhunt.com/) | [shipkeep](https://www.libhunt.com/r/shipkeep)
+
 ## 20261209
 - [LibHunt](https://www.libhunt.com/) | [bips](https://www.libhunt.com/r/bips)
 

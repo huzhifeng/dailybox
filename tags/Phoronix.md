@@ -1,3 +1,6 @@
+## 20261210
+- [Phoronix](https://www.phoronix.com/) | [AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs](https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE)
+
 ## 20261209
 - [Phoronix](https://www.phoronix.com/) | [Zed Editor Splits Out Its GPUI Rust UI Framework](https://www.phoronix.com/news/Zed-Splits-Out-GPUI)
 

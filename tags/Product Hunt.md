@@ -1,3 +1,6 @@
+## 20261210
+- [Product Hunt](https://www.producthunt.com) | [Claude Explore](https://www.producthunt.com/products/claude-explore)
+
 ## 20261209
 - [Product Hunt](https://www.producthunt.com) | [AI Search Console by Writesonic](https://www.producthunt.com/products/writesonic-2)
 

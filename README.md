@@ -1,36 +1,40 @@
-# Daily Box 20261209
+# Daily Box 20261210
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #13: Your Data, Your Machine](https://feed.itsfoss.com/link/24361/17566544/local-ai-weekly-13)
+- [It's FOSS](https://itsfoss.com/) | [A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support](https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise)
 
 ## 产品
-- [GitHub Trending](https://github.com/trending?since=daily) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-- [LibHunt](https://www.libhunt.com/) | [bips](https://www.libhunt.com/r/bips)
-- [Product Hunt](https://www.producthunt.com) | [AI Search Console by Writesonic](https://www.producthunt.com/products/writesonic-2)
+- [GitHub Trending](https://github.com/trending?since=daily) | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+- [LibHunt](https://www.libhunt.com/) | [shipkeep](https://www.libhunt.com/r/shipkeep)
+- [Product Hunt](https://www.producthunt.com) | [Claude Explore](https://www.producthunt.com/products/claude-explore)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [Zed Editor Splits Out Its GPUI Rust UI Framework](https://www.phoronix.com/news/Zed-Splits-Out-GPUI)
-- [9to5Linux](https://9to5linux.com/) | [Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS](https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts)
-- [每日环球视野](https://idai.ly/) | [December 9, 2026](http://m.idai.ly/se/a193iG?1796774400)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-08](https://www.daemonology.net/hn-daily/2026-12-08.html)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-10 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-10-HackerNews/)
+- [Phoronix](https://www.phoronix.com/) | [AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs](https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE)
+- [9to5Linux](https://9to5linux.com/) | [Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes](https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes)
+- [每日环球视野](https://idai.ly/) | [December 10, 2026](http://m.idai.ly/se/a193iG?1796860800)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-09](https://www.daemonology.net/hn-daily/2026-12-09.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-11 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-11-HackerNews/)
 - [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-09](https://hacker-podcast.agi.li/episode/2026-12-09)
-- [Hacker News](https://news.ycombinator.com/front) | [Olo – A whole desktop for Linux, in the spirit of BeOS](https://news.ycombinator.com/item?id=50829167)
+- [Hacker News](https://news.ycombinator.com/front) | [Bring back netbooks please](https://news.ycombinator.com/item?id=50844197)
+
+## 漫游
+- [博友圈](https://www.boyouquan.com/home) | [合荒小站：黑马？漏网之鱼？](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Fhehuang.site%2Fp%2Fdarkhorse-or-escapee%2F)
 
 ## 日报
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾](https://www.ifanr.com/1700019)
-- [极客早知道](https://www.geekpark.net/column/74) | [英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道](https://www.geekpark.net/news/375151)
+- [派早报](https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5) | [派早报：小米推出多款新品等](https://sspai.com/post/120372)
+- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325)
+- [极客早知道](https://www.geekpark.net/column/74) | [小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起](https://www.geekpark.net/news/375238)
 
 ## 视频
-- [哔哩哔哩综合热门](https://www.bilibili.com/v/popular/all/) | [攻守异型](https://b23.tv/BV1drCEzuExV)
+- [哔哩哔哩综合热门](https://www.bilibili.com/v/popular/all/) | [《鸣潮：永明的烬焰》PV｜Time to Dream](https://b23.tv/BV13PCxzUEV9)
 
 ## 语录
-- "愿得此身长报国，何须生入玉门关。" - 戴叔伦 《塞上曲二首·其二》
-- "酒阑更喜团茶苦，梦断偏宜瑞脑香。" - 李清照 《鹧鸪天·寒日萧萧上琐窗》
-- "If we open a quarrel between past and present, we shall find that we have lost the future." - Winston Churchill
+- "对于我们的幸福来说，别人的看法在本质上来讲并不十分重要。" - 叔本华 《人生的智慧》
+- "床空委清尘，室虚来悲风。" - 潘安 《悼亡诗三首》
+- "The only true wisdom is in knowing you know nothing." - Isocrates
 
 ## 更多
-- [前一天](archives/daily-box-20261208.md)
-- [后一天](archives/daily-box-20261210.md)
+- [前一天](archives/daily-box-20261209.md)
+- [后一天](archives/daily-box-20261211.md)
 
 EOF

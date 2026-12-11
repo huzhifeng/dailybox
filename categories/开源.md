@@ -1,3 +1,6 @@
+## 20261210
+- [It's FOSS](https://itsfoss.com/) | [A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support](https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise)
+
 ## 20261209
 - [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #13: Your Data, Your Machine](https://feed.itsfoss.com/link/24361/17566544/local-ai-weekly-13)
 

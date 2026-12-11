@@ -1,3 +1,9 @@
+## 20261210
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-09](https://www.daemonology.net/hn-daily/2026-12-09.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-11 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-11-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-09](https://hacker-podcast.agi.li/episode/2026-12-09)
+- [Hacker News](https://news.ycombinator.com/front) | [Bring back netbooks please](https://news.ycombinator.com/item?id=50844197)
+
 ## 20261209
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-08](https://www.daemonology.net/hn-daily/2026-12-08.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-10 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-10-HackerNews/)

@@ -1,3 +1,7 @@
+## 20261210
+- [Phoronix](https://www.phoronix.com/) | [AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs](https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE)
+- [9to5Linux](https://9to5linux.com/) | [Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes](https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes)
+
 ## 20261209
 - [Phoronix](https://www.phoronix.com/) | [Zed Editor Splits Out Its GPUI Rust UI Framework](https://www.phoronix.com/news/Zed-Splits-Out-GPUI)
 - [9to5Linux](https://9to5linux.com/) | [Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS](https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts)

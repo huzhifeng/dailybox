@@ -1,3 +1,6 @@
+## 20261210
+- [9to5Linux](https://9to5linux.com/) | [Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes](https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes)
+
 ## 20261209
 - [9to5Linux](https://9to5linux.com/) | [Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS](https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts)
 

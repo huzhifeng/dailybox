@@ -1,3 +1,6 @@
+## 20261210
+- [GitHub Trending](https://github.com/trending?since=daily) | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+
 ## 20261209
 - [GitHub Trending](https://github.com/trending?since=daily) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
