@@ -1,3 +1,7 @@
+## 20261211
+- [Phoronix](https://www.phoronix.com/) | [Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID](https://www.phoronix.com/news/Vulkan-1.4.371)
+- [9to5Linux](https://9to5linux.com/) | [KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps](https://9to5linux.com/kde-frameworks-6-33-is-out-now-to-speed-up-icon-loading-in-all-kde-apps)
+
 ## 20261210
 - [Phoronix](https://www.phoronix.com/) | [AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs](https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE)
 - [9to5Linux](https://9to5linux.com/) | [Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes](https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes)

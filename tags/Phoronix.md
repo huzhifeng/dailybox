@@ -1,3 +1,6 @@
+## 20261211
+- [Phoronix](https://www.phoronix.com/) | [Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID](https://www.phoronix.com/news/Vulkan-1.4.371)
+
 ## 20261210
 - [Phoronix](https://www.phoronix.com/) | [AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs](https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE)
 

@@ -1,3 +1,6 @@
+## 20261211
+- [Product Hunt](https://www.producthunt.com) | [Tabifai](https://www.producthunt.com/products/tabifai)
+
 ## 20261210
 - [Product Hunt](https://www.producthunt.com) | [Claude Explore](https://www.producthunt.com/products/claude-explore)
 

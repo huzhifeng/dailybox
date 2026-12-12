@@ -1,3 +1,6 @@
+## 20261211
+- [GitHub Trending](https://github.com/trending?since=daily) | [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
 ## 20261210
 - [GitHub Trending](https://github.com/trending?since=daily) | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 

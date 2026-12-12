@@ -1,3 +1,6 @@
+## 20261211
+- [It's FOSS](https://itsfoss.com/) | [Senior Engineer Quits Google Because It "Broke its Promise Not to Develop AI for Autonomous Weapons"](https://feed.itsfoss.com/link/24361/17567934/google-engineer-quits-over-ai-weapons)
+
 ## 20261210
 - [It's FOSS](https://itsfoss.com/) | [A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support](https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise)
 

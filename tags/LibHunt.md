@@ -1,3 +1,6 @@
+## 20261211
+- [LibHunt](https://www.libhunt.com/) | [bssh](https://www.libhunt.com/r/bssh)
+
 ## 20261210
 - [LibHunt](https://www.libhunt.com/) | [shipkeep](https://www.libhunt.com/r/shipkeep)
 

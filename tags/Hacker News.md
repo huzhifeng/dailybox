@@ -1,3 +1,9 @@
+## 20261211
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-10](https://www.daemonology.net/hn-daily/2026-12-10.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-12 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-12-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-11](https://hacker-podcast.agi.li/episode/2026-12-11)
+- [Hacker News](https://news.ycombinator.com/front) | [Cosmopolitan v5.0](https://news.ycombinator.com/item?id=50860580)
+
 ## 20261210
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-09](https://www.daemonology.net/hn-daily/2026-12-09.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-11 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-11-HackerNews/)
