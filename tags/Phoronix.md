@@ -1,3 +1,6 @@
+## 20261212
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression](https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix)
+
 ## 20261211
 - [Phoronix](https://www.phoronix.com/) | [Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID](https://www.phoronix.com/news/Vulkan-1.4.371)
 

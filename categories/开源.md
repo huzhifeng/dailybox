@@ -1,3 +1,6 @@
+## 20261212
+- [It's FOSS](https://itsfoss.com/) | [French Organizations Are Chipping in to Build a Jira and Confluence Alternative](https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative)
+
 ## 20261211
 - [It's FOSS](https://itsfoss.com/) | [Senior Engineer Quits Google Because It "Broke its Promise Not to Develop AI for Autonomous Weapons"](https://feed.itsfoss.com/link/24361/17567934/google-engineer-quits-over-ai-weapons)
 
