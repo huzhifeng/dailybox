@@ -1,3 +1,6 @@
+## 20261213
+- [Product Hunt](https://www.producthunt.com) | [Instinct app](https://www.producthunt.com/products/instinct-3)
+
 ## 20261211
 - [Product Hunt](https://www.producthunt.com) | [Tabifai](https://www.producthunt.com/products/tabifai)
 

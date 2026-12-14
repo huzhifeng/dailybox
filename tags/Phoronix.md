@@ -1,3 +1,6 @@
+## 20261213
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"](https://www.phoronix.com/news/Linux-7.4-rc7-Released)
+
 ## 20261212
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression](https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix)
 

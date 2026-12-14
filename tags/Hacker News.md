@@ -1,3 +1,9 @@
+## 20261213
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-12](https://www.daemonology.net/hn-daily/2026-12-12.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-14 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-14-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-13](https://hacker-podcast.agi.li/episode/2026-12-13)
+- [Hacker News](https://news.ycombinator.com/front) | [I’m leaving Canonical and planning to support open source software in Namibia](https://news.ycombinator.com/item?id=50882876)
+
 ## 20261212
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-11](https://www.daemonology.net/hn-daily/2026-12-11.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-13 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-13-HackerNews/)

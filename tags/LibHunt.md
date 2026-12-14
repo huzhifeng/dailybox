@@ -1,3 +1,6 @@
+## 20261213
+- [LibHunt](https://www.libhunt.com/) | [Apache](https://www.libhunt.com/r/httpd)
+
 ## 20261211
 - [LibHunt](https://www.libhunt.com/) | [bssh](https://www.libhunt.com/r/bssh)
 

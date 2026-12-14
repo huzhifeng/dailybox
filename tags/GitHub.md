@@ -1,3 +1,6 @@
+## 20261213
+- [GitHub Trending](https://github.com/trending?since=daily) | [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
 ## 20261212
 - [GitHub Trending](https://github.com/trending?since=daily) | [mksglu/context-mode](https://github.com/mksglu/context-mode)
 

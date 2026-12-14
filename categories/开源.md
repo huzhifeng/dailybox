@@ -1,3 +1,6 @@
+## 20261213
+- [It's FOSS](https://itsfoss.com/) | [The Most Overlooked Part of Linux Customization? Your Cursor](https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux)
+
 ## 20261212
 - [It's FOSS](https://itsfoss.com/) | [French Organizations Are Chipping in to Build a Jira and Confluence Alternative](https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative)
 
