@@ -1,3 +1,6 @@
+## 20261215
+- [Phoronix](https://www.phoronix.com/) | [chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs](https://www.phoronix.com/news/chipStar-1.4)
+
 ## 20261213
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"](https://www.phoronix.com/news/Linux-7.4-rc7-Released)
 

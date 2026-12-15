@@ -1,3 +1,6 @@
+## 20261215
+- [GitHub Trending](https://github.com/trending?since=daily) | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
 ## 20261213
 - [GitHub Trending](https://github.com/trending?since=daily) | [mksglu/context-mode](https://github.com/mksglu/context-mode)
 

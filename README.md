@@ -1,34 +1,28 @@
-# Daily Box 20261213
+# Daily Box 20261215
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [The Most Overlooked Part of Linux Customization? Your Cursor](https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux)
+- [It's FOSS](https://itsfoss.com/) | [If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive](https://feed.itsfoss.com/link/24361/17570434/hugging-face-decentralized-alternatives)
 
 ## 产品
-- [GitHub Trending](https://github.com/trending?since=daily) | [mksglu/context-mode](https://github.com/mksglu/context-mode)
-- [LibHunt](https://www.libhunt.com/) | [Apache](https://www.libhunt.com/r/httpd)
-- [Product Hunt](https://www.producthunt.com) | [Instinct app](https://www.producthunt.com/products/instinct-3)
+- [GitHub Trending](https://github.com/trending?since=daily) | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- [LibHunt](https://www.libhunt.com/) | [pirateface_cli](https://www.libhunt.com/r/pirateface_cli)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"](https://www.phoronix.com/news/Linux-7.4-rc7-Released)
-- [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 13th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026)
-- [每日环球视野](https://idai.ly/) | [December 13, 2026](http://m.idai.ly/se/a193iG?1797120000)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-12](https://www.daemonology.net/hn-daily/2026-12-12.html)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-14 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-14-HackerNews/)
-- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-13](https://hacker-podcast.agi.li/episode/2026-12-13)
-- [Hacker News](https://news.ycombinator.com/front) | [I’m leaving Canonical and planning to support open source software in Namibia](https://news.ycombinator.com/item?id=50882876)
-
-## 日报
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」](https://www.ifanr.com/1700774)
-
-## 视频
-- [哔哩哔哩综合热门](https://www.bilibili.com/v/popular/all/) | [《原神》角色预告-「安娜丝塔夏：破晓」](https://b23.tv/BV1JGCQzMECs)
+- [Phoronix](https://www.phoronix.com/) | [chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs](https://www.phoronix.com/news/chipStar-1.4)
+- [9to5Linux](https://9to5linux.com/) | [Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T](https://9to5linux.com/alpine-linux-3-25-1-brings-updated-kernels-u-boot-fix-for-radxa-rock-5t)
+- [每日环球视野](https://idai.ly/) | [December 14, 2026](http://m.idai.ly/se/a193iG?1797206400)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-14](https://www.daemonology.net/hn-daily/2026-12-14.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-15 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-15-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-14](https://hacker-podcast.agi.li/episode/2026-12-14)
+- [Hacker News](https://news.ycombinator.com/front) | [Researcher releases iOS zero-day after no response from Apple](https://news.ycombinator.com/item?id=50906571)
 
 ## 语录
-- "舞低杨柳楼心月，歌尽桃花扇底风。" - 晏几道 《鹧鸪天·彩袖殷勤捧玉钟》
-- "Truth is powerful and it prevails." - Sojourner Truth
+- "世界脱节了，这是怎样一个被诅咒的因果啊，竟是因为纠正它而生!" - 威廉·莎士比亚 《哈姆雷特》
+- "入春才七日，离家已二年。" - 薛道衡 《人日思归》
+- "The key to growth is the introduction of higher dimensions of consciousness into our awareness." - Laozi
 
 ## 更多
-- [前一天](archives/daily-box-20261212.md)
-- [后一天](archives/daily-box-20261214.md)
+- [前一天](archives/daily-box-20261214.md)
+- [后一天](archives/daily-box-20261216.md)
 
 EOF

@@ -1,3 +1,6 @@
+## 20261215
+- [It's FOSS](https://itsfoss.com/) | [If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive](https://feed.itsfoss.com/link/24361/17570434/hugging-face-decentralized-alternatives)
+
 ## 20261213
 - [It's FOSS](https://itsfoss.com/) | [The Most Overlooked Part of Linux Customization? Your Cursor](https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux)
 

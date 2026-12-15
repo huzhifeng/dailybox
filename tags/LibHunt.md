@@ -1,3 +1,6 @@
+## 20261215
+- [LibHunt](https://www.libhunt.com/) | [pirateface_cli](https://www.libhunt.com/r/pirateface_cli)
+
 ## 20261213
 - [LibHunt](https://www.libhunt.com/) | [Apache](https://www.libhunt.com/r/httpd)
 

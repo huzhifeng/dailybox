@@ -1,3 +1,6 @@
+## 20261215
+- [9to5Linux](https://9to5linux.com/) | [Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T](https://9to5linux.com/alpine-linux-3-25-1-brings-updated-kernels-u-boot-fix-for-radxa-rock-5t)
+
 ## 20261213
 - [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 13th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026)
 
