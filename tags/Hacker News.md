@@ -1,5 +1,11 @@
 ## 20261215
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-14](https://www.daemonology.net/hn-daily/2026-12-14.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-16 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-16-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-15](https://hacker-podcast.agi.li/episode/2026-12-15)
+- [Hacker News](https://news.ycombinator.com/front) | [Gemini Decision 2](https://news.ycombinator.com/item?id=50911482)
+
+## 20261215
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-14](https://www.daemonology.net/hn-daily/2026-12-14.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-15 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-15-HackerNews/)
 - [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-14](https://hacker-podcast.agi.li/episode/2026-12-14)
 - [Hacker News](https://news.ycombinator.com/front) | [Researcher releases iOS zero-day after no response from Apple](https://news.ycombinator.com/item?id=50906571)

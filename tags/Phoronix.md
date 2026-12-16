@@ -1,4 +1,7 @@
 ## 20261215
+- [Phoronix](https://www.phoronix.com/) | [FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery](https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting)
+
+## 20261215
 - [Phoronix](https://www.phoronix.com/) | [chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs](https://www.phoronix.com/news/chipStar-1.4)
 
 ## 20261213
