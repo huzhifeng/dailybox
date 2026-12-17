@@ -1,3 +1,7 @@
+## 20261216
+- [Phoronix](https://www.phoronix.com/) | [RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs](https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse)
+- [9to5Linux](https://9to5linux.com/) | [Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes](https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes)
+
 ## 20261215
 - [Phoronix](https://www.phoronix.com/) | [FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery](https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting)
 - [9to5Linux](https://9to5linux.com/) | [Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T](https://9to5linux.com/alpine-linux-3-25-1-brings-updated-kernels-u-boot-fix-for-radxa-rock-5t)

@@ -1,3 +1,6 @@
+## 20261216
+- [Phoronix](https://www.phoronix.com/) | [RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs](https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse)
+
 ## 20261215
 - [Phoronix](https://www.phoronix.com/) | [FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery](https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting)
 

@@ -1,3 +1,6 @@
+## 20261216
+- [9to5Linux](https://9to5linux.com/) | [Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes](https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes)
+
 ## 20261215
 - [9to5Linux](https://9to5linux.com/) | [Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T](https://9to5linux.com/alpine-linux-3-25-1-brings-updated-kernels-u-boot-fix-for-radxa-rock-5t)
 

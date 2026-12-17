@@ -1,3 +1,6 @@
+## 20261216
+- [GitHub Trending](https://github.com/trending?since=daily) | [openai/plugins](https://github.com/openai/plugins)
+
 ## 20261215
 - [GitHub Trending](https://github.com/trending?since=daily) | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
