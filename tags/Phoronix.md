@@ -1,3 +1,6 @@
+## 20261217
+- [Phoronix](https://www.phoronix.com/) | [Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities](https://www.phoronix.com/news/Slim-Bootloader-26.06)
+
 ## 20261216
 - [Phoronix](https://www.phoronix.com/) | [RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs](https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse)
 

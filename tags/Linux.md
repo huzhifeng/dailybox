@@ -1,3 +1,7 @@
+## 20261217
+- [Phoronix](https://www.phoronix.com/) | [Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities](https://www.phoronix.com/news/Slim-Bootloader-26.06)
+- [9to5Linux](https://9to5linux.com/) | [Tails 7.19.1 Anonymous Linux OS Fixes Boot Issues and Updates Persistent Storage](https://9to5linux.com/tails-7-19-1-anonymous-linux-os-fixes-boot-issues-and-updates-persistent-storage)
+
 ## 20261216
 - [Phoronix](https://www.phoronix.com/) | [RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs](https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse)
 - [9to5Linux](https://9to5linux.com/) | [Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes](https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes)

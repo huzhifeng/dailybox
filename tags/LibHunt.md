@@ -1,3 +1,6 @@
+## 20261217
+- [LibHunt](https://www.libhunt.com/) | [hindsight](https://www.libhunt.com/r/hindsight)
+
 ## 20261215
 - [LibHunt](https://www.libhunt.com/) | [pirateface_cli](https://www.libhunt.com/r/pirateface_cli)
 

@@ -1,3 +1,6 @@
+## 20261217
+- [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes](https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51)
+
 ## 20261216
 - [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #14: Keep It Local, Keep It Open](https://feed.itsfoss.com/link/24361/17571233/local-ai-weekly-14)
 
