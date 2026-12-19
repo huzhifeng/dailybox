@@ -1,3 +1,6 @@
+## 20261218
+- [9to5Linux](https://9to5linux.com/) | [QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements](https://9to5linux.com/qemu-11-2-released-with-arm-risc-v-powerpc-and-x86-emulation-improvements)
+
 ## 20261217
 - [9to5Linux](https://9to5linux.com/) | [Tails 7.19.1 Anonymous Linux OS Fixes Boot Issues and Updates Persistent Storage](https://9to5linux.com/tails-7-19-1-anonymous-linux-os-fixes-boot-issues-and-updates-persistent-storage)
 

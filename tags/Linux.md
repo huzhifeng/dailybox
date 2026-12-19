@@ -1,3 +1,7 @@
+## 20261218
+- [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug](https://www.phoronix.com/news/Wine-12.0-rc3-Released)
+- [9to5Linux](https://9to5linux.com/) | [QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements](https://9to5linux.com/qemu-11-2-released-with-arm-risc-v-powerpc-and-x86-emulation-improvements)
+
 ## 20261217
 - [Phoronix](https://www.phoronix.com/) | [Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities](https://www.phoronix.com/news/Slim-Bootloader-26.06)
 - [9to5Linux](https://9to5linux.com/) | [Tails 7.19.1 Anonymous Linux OS Fixes Boot Issues and Updates Persistent Storage](https://9to5linux.com/tails-7-19-1-anonymous-linux-os-fixes-boot-issues-and-updates-persistent-storage)

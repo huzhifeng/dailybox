@@ -1,3 +1,6 @@
+## 20261218
+- [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug](https://www.phoronix.com/news/Wine-12.0-rc3-Released)
+
 ## 20261217
 - [Phoronix](https://www.phoronix.com/) | [Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities](https://www.phoronix.com/news/Slim-Bootloader-26.06)
 

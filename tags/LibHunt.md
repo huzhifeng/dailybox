@@ -1,3 +1,6 @@
+## 20261218
+- [LibHunt](https://www.libhunt.com/) | [openclaw](https://www.libhunt.com/r/openclaw)
+
 ## 20261217
 - [LibHunt](https://www.libhunt.com/) | [hindsight](https://www.libhunt.com/r/hindsight)
 

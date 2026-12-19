@@ -1,3 +1,6 @@
+## 20261218
+- [It's FOSS](https://itsfoss.com/) | [7 Things I Love in Linux Mint 27 (And 3 Things I Hate)](https://feed.itsfoss.com/link/24361/17572424/mint-27-features-love-miss)
+
 ## 20261217
 - [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes](https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51)
 
