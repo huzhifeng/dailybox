@@ -1,3 +1,7 @@
+## 20261219
+- [Phoronix](https://www.phoronix.com/) | [SDL 3.6 Beta Released With New APIs, Wayland Improvements](https://www.phoronix.com/news/SDL-3.6-Beta)
+- [9to5Linux](https://9to5linux.com/) | [Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs](https://9to5linux.com/mixxx-2-5-7-open-source-dj-app-improves-controller-support-and-fixes-bugs)
+
 ## 20261218
 - [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug](https://www.phoronix.com/news/Wine-12.0-rc3-Released)
 - [9to5Linux](https://9to5linux.com/) | [QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements](https://9to5linux.com/qemu-11-2-released-with-arm-risc-v-powerpc-and-x86-emulation-improvements)

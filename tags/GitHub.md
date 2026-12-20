@@ -1,3 +1,6 @@
+## 20261219
+- [GitHub Trending](https://github.com/trending?since=daily) | [mattpocock/skills](https://github.com/mattpocock/skills)
+
 ## 20261218
 - [GitHub Trending](https://github.com/trending?since=daily) | [openai/plugins](https://github.com/openai/plugins)
 

@@ -1,3 +1,6 @@
+## 20261219
+- [Phoronix](https://www.phoronix.com/) | [SDL 3.6 Beta Released With New APIs, Wayland Improvements](https://www.phoronix.com/news/SDL-3.6-Beta)
+
 ## 20261218
 - [Phoronix](https://www.phoronix.com/) | [Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug](https://www.phoronix.com/news/Wine-12.0-rc3-Released)
 

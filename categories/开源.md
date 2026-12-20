@@ -1,3 +1,6 @@
+## 20261219
+- [It's FOSS](https://itsfoss.com/) | [Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced](https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap)
+
 ## 20261218
 - [It's FOSS](https://itsfoss.com/) | [7 Things I Love in Linux Mint 27 (And 3 Things I Hate)](https://feed.itsfoss.com/link/24361/17572424/mint-27-features-love-miss)
 

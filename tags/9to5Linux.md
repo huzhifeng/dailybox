@@ -1,3 +1,6 @@
+## 20261219
+- [9to5Linux](https://9to5linux.com/) | [Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs](https://9to5linux.com/mixxx-2-5-7-open-source-dj-app-improves-controller-support-and-fixes-bugs)
+
 ## 20261218
 - [9to5Linux](https://9to5linux.com/) | [QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements](https://9to5linux.com/qemu-11-2-released-with-arm-risc-v-powerpc-and-x86-emulation-improvements)
 
