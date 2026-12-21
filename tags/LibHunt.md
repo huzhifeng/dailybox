@@ -1,3 +1,6 @@
+## 20261220
+- [LibHunt](https://www.libhunt.com/) | [vllm](https://www.libhunt.com/r/vllm)
+
 ## 20261218
 - [LibHunt](https://www.libhunt.com/) | [openclaw](https://www.libhunt.com/r/openclaw)
 

@@ -1,3 +1,6 @@
+## 20261220
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware](https://www.phoronix.com/news/Linux-7.4-Released)
+
 ## 20261219
 - [Phoronix](https://www.phoronix.com/) | [SDL 3.6 Beta Released With New APIs, Wayland Improvements](https://www.phoronix.com/news/SDL-3.6-Beta)
 

@@ -1,3 +1,6 @@
+## 20261220
+- [GitHub Trending](https://github.com/trending?since=daily) | [google/GNM](https://github.com/google/GNM)
+
 ## 20261219
 - [GitHub Trending](https://github.com/trending?since=daily) | [mattpocock/skills](https://github.com/mattpocock/skills)
 

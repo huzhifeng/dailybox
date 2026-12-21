@@ -1,3 +1,9 @@
+## 20261220
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-19](https://www.daemonology.net/hn-daily/2026-12-19.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-21 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-21-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-18](https://hacker-podcast.agi.li/episode/2026-12-18)
+- [Hacker News](https://news.ycombinator.com/front) | [Goodbye, Anthropic](https://news.ycombinator.com/item?id=50983207)
+
 ## 20261219
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-18](https://www.daemonology.net/hn-daily/2026-12-18.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-20 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-20-HackerNews/)

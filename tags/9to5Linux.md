@@ -1,3 +1,6 @@
+## 20261220
+- [9to5Linux](https://9to5linux.com/) | [Linux Kernel 7.4 Officially Released, This Is What’s New](https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new)
+
 ## 20261219
 - [9to5Linux](https://9to5linux.com/) | [Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs](https://9to5linux.com/mixxx-2-5-7-open-source-dj-app-improves-controller-support-and-fixes-bugs)
 

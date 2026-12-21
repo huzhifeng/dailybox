@@ -1,3 +1,6 @@
+## 20261220
+- [It's FOSS](https://itsfoss.com/) | [I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way](https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub)
+
 ## 20261219
 - [It's FOSS](https://itsfoss.com/) | [Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced](https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap)
 
