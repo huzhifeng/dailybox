@@ -1,3 +1,6 @@
+## 20261221
+- [It's FOSS](https://itsfoss.com/) | [Could This be the Future of KDE Plasma Desktop?](https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments)
+
 ## 20261220
 - [It's FOSS](https://itsfoss.com/) | [I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way](https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub)
 

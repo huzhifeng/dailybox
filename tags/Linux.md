@@ -1,3 +1,7 @@
+## 20261221
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
+- [9to5Linux](https://9to5linux.com/) | [Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase](https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase)
+
 ## 20261220
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware](https://www.phoronix.com/news/Linux-7.4-Released)
 - [9to5Linux](https://9to5linux.com/) | [Linux Kernel 7.4 Officially Released, This Is What’s New](https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new)

@@ -1,3 +1,6 @@
+## 20261221
+- [Phoronix](https://www.phoronix.com/) | [Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
+
 ## 20261220
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware](https://www.phoronix.com/news/Linux-7.4-Released)
 

@@ -1,3 +1,9 @@
+## 20261221
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-20](https://www.daemonology.net/hn-daily/2026-12-20.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-22 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-22-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-21](https://hacker-podcast.agi.li/episode/2026-12-21)
+- [Hacker News](https://news.ycombinator.com/front) | [Opus 5.6 blocks any research in number theory and algebraic geometry](https://news.ycombinator.com/item?id=50999499)
+
 ## 20261220
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-19](https://www.daemonology.net/hn-daily/2026-12-19.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-21 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-21-HackerNews/)

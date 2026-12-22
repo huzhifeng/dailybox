@@ -1,3 +1,6 @@
+## 20261221
+- [9to5Linux](https://9to5linux.com/) | [Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase](https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase)
+
 ## 20261220
 - [9to5Linux](https://9to5linux.com/) | [Linux Kernel 7.4 Officially Released, This Is What’s New](https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new)
 
