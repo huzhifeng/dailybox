@@ -1,3 +1,9 @@
+## 20261222
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-21](https://www.daemonology.net/hn-daily/2026-12-21.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-23 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-23-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-21](https://hacker-podcast.agi.li/episode/2026-12-21)
+- [Hacker News](https://news.ycombinator.com/front) | [The Blood programming language](https://news.ycombinator.com/item?id=51013015)
+
 ## 20261221
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-20](https://www.daemonology.net/hn-daily/2026-12-20.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-22 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-22-HackerNews/)

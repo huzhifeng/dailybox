@@ -1,3 +1,6 @@
+## 20261222
+- [GitHub Trending](https://github.com/trending?since=daily) | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
 ## 20261221
 - [GitHub Trending](https://github.com/trending?since=daily) | [google/GNM](https://github.com/google/GNM)
 

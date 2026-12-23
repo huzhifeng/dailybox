@@ -1,3 +1,6 @@
+## 20261222
+- [It's FOSS](https://itsfoss.com/) | [KDE Joins the "Own Your Phone" Movement in the EU](https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative)
+
 ## 20261221
 - [It's FOSS](https://itsfoss.com/) | [Could This be the Future of KDE Plasma Desktop?](https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments)
 

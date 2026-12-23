@@ -1,35 +1,36 @@
-# Daily Box 20261221
+# Daily Box 20261222
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [Could This be the Future of KDE Plasma Desktop?](https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments)
+- [It's FOSS](https://itsfoss.com/) | [KDE Joins the "Own Your Phone" Movement in the EU](https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative)
 
 ## 产品
-- [GitHub Trending](https://github.com/trending?since=daily) | [google/GNM](https://github.com/google/GNM)
+- [GitHub Trending](https://github.com/trending?since=daily) | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- [LibHunt](https://www.libhunt.com/) | [RowSafe](https://www.libhunt.com/r/rowsafe)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
-- [9to5Linux](https://9to5linux.com/) | [Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase](https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase)
-- [每日环球视野](https://idai.ly/) | [December 21, 2026](http://m.idai.ly/se/a193iG?1797811200)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-20](https://www.daemonology.net/hn-daily/2026-12-20.html)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-22 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-22-HackerNews/)
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS](https://www.phoronix.com/news/Microsoft-LiteBox-0.2)
+- [9to5Linux](https://9to5linux.com/) | [Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS](https://9to5linux.com/debian-based-finnix-252-linux-distro-for-sysadmins-is-out-with-linux-7-3-lts)
+- [每日环球视野](https://idai.ly/) | [December 22, 2026](http://m.idai.ly/se/a193iG?1797897600)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-21](https://www.daemonology.net/hn-daily/2026-12-21.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-23 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-23-HackerNews/)
 - [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-21](https://hacker-podcast.agi.li/episode/2026-12-21)
-- [Hacker News](https://news.ycombinator.com/front) | [Opus 5.6 blocks any research in number theory and algebraic geometry](https://news.ycombinator.com/item?id=50999499)
+- [Hacker News](https://news.ycombinator.com/front) | [The Blood programming language](https://news.ycombinator.com/item?id=51013015)
+
+## 漫游
+- [博友圈](https://www.boyouquan.com/home) | [云风的 BLOG：在 soluna 上的一些工作](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Fblog.codingnow.com%2F2026%2F12%2Fsoluna.html)
 
 ## 日报
-- [派早报](https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5) | [派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队](https://www.ifanr.com/1703418)
-- [极客早知道](https://www.geekpark.net/column/74) | [DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道](https://www.geekpark.net/news/375738)
-
-## 视频
-- [哔哩哔哩综合热门](https://www.bilibili.com/v/popular/all/) | [《全自动考试》](https://b23.tv/BV1FJSKztEJR)
+- [派早报](https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5) | [派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
+- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760)
+- [极客早知道](https://www.geekpark.net/column/74) | [苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道](https://www.geekpark.net/news/375797)
 
 ## 语录
-- "若是前生未有缘，待重结、来生愿。" - 乐婉 《卜算子·答施》
-- "家在梦中何日到，春来江上几人还？" - 卢纶 《长安春望》
-- "Failure will never overtake me if my determination to succeed is strong enough." - Og Mandino
+- "为学日益，为道日损。" - 李耳 《道德经》
+- "六翮飘飖私自怜，一离京洛十馀年。" - 高适 《别董大二首》
+- "By going beyond your own problems and taking care of others, you gain inner strength, self-confidence, courage, and a greater sense of calm." - Dalai Lama
 
 ## 更多
-- [前一天](archives/daily-box-20261220.md)
-- [后一天](archives/daily-box-20261222.md)
+- [前一天](archives/daily-box-20261221.md)
+- [后一天](archives/daily-box-20261223.md)
 
 EOF

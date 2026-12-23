@@ -1,3 +1,6 @@
+## 20261222
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS](https://www.phoronix.com/news/Microsoft-LiteBox-0.2)
+
 ## 20261221
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
 

@@ -1,3 +1,6 @@
+## 20261222
+- [9to5Linux](https://9to5linux.com/) | [Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS](https://9to5linux.com/debian-based-finnix-252-linux-distro-for-sysadmins-is-out-with-linux-7-3-lts)
+
 ## 20261221
 - [9to5Linux](https://9to5linux.com/) | [Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase](https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase)
 

@@ -1,3 +1,6 @@
+## 20261222
+- [LibHunt](https://www.libhunt.com/) | [RowSafe](https://www.libhunt.com/r/rowsafe)
+
 ## 20261220
 - [LibHunt](https://www.libhunt.com/) | [vllm](https://www.libhunt.com/r/vllm)
 

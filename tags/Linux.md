@@ -1,3 +1,7 @@
+## 20261222
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS](https://www.phoronix.com/news/Microsoft-LiteBox-0.2)
+- [9to5Linux](https://9to5linux.com/) | [Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS](https://9to5linux.com/debian-based-finnix-252-linux-distro-for-sysadmins-is-out-with-linux-7-3-lts)
+
 ## 20261221
 - [Phoronix](https://www.phoronix.com/) | [Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
 - [9to5Linux](https://9to5linux.com/) | [Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase](https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase)
