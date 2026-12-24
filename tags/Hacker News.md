@@ -1,3 +1,9 @@
+## 20261223
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-22](https://www.daemonology.net/hn-daily/2026-12-22.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-24 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-24-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-23](https://hacker-podcast.agi.li/episode/2026-12-23)
+- [Hacker News](https://news.ycombinator.com/front) | [Opus 5.6 passes Opus 5.5 as most condescending model](https://news.ycombinator.com/item?id=51030873)
+
 ## 20261222
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-21](https://www.daemonology.net/hn-daily/2026-12-21.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-23 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-23-HackerNews/)

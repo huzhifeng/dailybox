@@ -1,3 +1,6 @@
+## 20261223
+- [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #15: Frontier AI Gets a Guest List](https://feed.itsfoss.com/link/24361/17575607/local-ai-weekly-15)
+
 ## 20261222
 - [It's FOSS](https://itsfoss.com/) | [KDE Joins the "Own Your Phone" Movement in the EU](https://feed.itsfoss.com/link/24361/17575049/own-your-phone-initiative)
 
