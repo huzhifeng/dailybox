@@ -1,3 +1,6 @@
+## 20261224
+- [9to5Linux](https://9to5linux.com/) | [qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes](https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes)
+
 ## 20261223
 - [9to5Linux](https://9to5linux.com/) | [Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio](https://9to5linux.com/giada-1-6-1-hardcore-loop-machine-released-with-faster-and-more-stable-audio)
 

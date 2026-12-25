@@ -1,3 +1,6 @@
+## 20261224
+- [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52)
+
 ## 20261223
 - [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #15: Frontier AI Gets a Guest List](https://feed.itsfoss.com/link/24361/17575607/local-ai-weekly-15)
 

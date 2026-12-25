@@ -1,3 +1,6 @@
+## 20261224
+- [GitHub Trending](https://github.com/trending?since=daily) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+
 ## 20261223
 - [GitHub Trending](https://github.com/trending?since=daily) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 

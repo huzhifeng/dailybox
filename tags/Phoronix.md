@@ -1,3 +1,6 @@
+## 20261224
+- [Phoronix](https://www.phoronix.com/) | [67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older](https://www.phoronix.com/news/Linux-7.5-x86-mm)
+
 ## 20261223
 - [Phoronix](https://www.phoronix.com/) | [GNU Coreutils 9.13 Released With Some Nice Performance Improvements](https://www.phoronix.com/news/GNU-Coreutils-9.13)
 
