@@ -1,3 +1,9 @@
+## 20261225
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-24](https://www.daemonology.net/hn-daily/2026-12-24.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-26 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-26-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-25](https://hacker-podcast.agi.li/episode/2026-12-25)
+- [Hacker News](https://news.ycombinator.com/front) | [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://news.ycombinator.com/item?id=51053188)
+
 ## 20261224
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-23](https://www.daemonology.net/hn-daily/2026-12-23.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-25 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-25-HackerNews/)

@@ -1,3 +1,6 @@
+## 20261225
+- [LibHunt](https://www.libhunt.com/) | [OpenShell](https://www.libhunt.com/r/NVIDIA/OpenShell)
+
 ## 20261222
 - [LibHunt](https://www.libhunt.com/) | [RowSafe](https://www.libhunt.com/r/rowsafe)
 

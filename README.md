@@ -1,34 +1,35 @@
-# Daily Box 20261224
+# Daily Box 20261225
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52)
+- [It's FOSS](https://itsfoss.com/) | [From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026](https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026)
 
 ## 产品
-- [GitHub Trending](https://github.com/trending?since=daily) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+- [GitHub Trending](https://github.com/trending?since=daily) | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [LibHunt](https://www.libhunt.com/) | [OpenShell](https://www.libhunt.com/r/NVIDIA/OpenShell)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older](https://www.phoronix.com/news/Linux-7.5-x86-mm)
-- [9to5Linux](https://9to5linux.com/) | [qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes](https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes)
-- [每日环球视野](https://idai.ly/) | [December 24, 2026](http://m.idai.ly/se/a193iG?1798070400)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-23](https://www.daemonology.net/hn-daily/2026-12-23.html)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-25 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-25-HackerNews/)
-- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-22](https://hacker-podcast.agi.li/episode/2026-12-22)
-- [Hacker News](https://news.ycombinator.com/front) | [Backdoor in upstream anacron since Dec 2025](https://news.ycombinator.com/item?id=51041924)
+- [Phoronix](https://www.phoronix.com/) | [Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus](https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM)
+- [9to5Linux](https://9to5linux.com/) | [DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs](https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs)
+- [每日环球视野](https://idai.ly/) | [December 25, 2026](http://m.idai.ly/se/a193iG?1798156800)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-24](https://www.daemonology.net/hn-daily/2026-12-24.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-26 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-26-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-25](https://hacker-podcast.agi.li/episode/2026-12-25)
+- [Hacker News](https://news.ycombinator.com/front) | [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://news.ycombinator.com/item?id=51053188)
 
 ## 漫游
-- [博友圈](https://www.boyouquan.com/home) | [魏文超博客：《有趣的中年老头子》](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Fwww.weiwenchao.com%2F3117.html)
+- [博友圈](https://www.boyouquan.com/home) | [傥师妹的小空间：就在圣诞节这天写下今年的年度总结吧](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Fblog.224418.xyz%2Fposts%2F4443f7c8%2F)
 
 ## 日报
-- [派早报](https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5) | [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501)
-- [极客早知道](https://www.geekpark.net/column/74) | [29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道](https://www.geekpark.net/news/375912)
+- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652)
+- [极客早知道](https://www.geekpark.net/column/74) | [雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能](https://www.geekpark.net/news/375958)
 
 ## 语录
-- "怀旧空吟闻笛赋，到乡翻似烂柯人。" - 刘禹锡 《酬乐天扬州初逢席上见赠》
-- "If we open a quarrel between past and present, we shall find that we have lost the future." - Winston Churchill
+- "前度刘郎归去后，溪上碧桃多少。" - 张炎 《南浦·春水》
+- "将军发白马，旌节度黄河。" - 李白 《发白马》
+- "Never find fault with the absent." - Alexander Pope
 
 ## 更多
-- [前一天](archives/daily-box-20261223.md)
-- [后一天](archives/daily-box-20261225.md)
+- [前一天](archives/daily-box-20261224.md)
+- [后一天](archives/daily-box-20261226.md)
 
 EOF

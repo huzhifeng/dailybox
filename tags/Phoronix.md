@@ -1,3 +1,6 @@
+## 20261225
+- [Phoronix](https://www.phoronix.com/) | [Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus](https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM)
+
 ## 20261224
 - [Phoronix](https://www.phoronix.com/) | [67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older](https://www.phoronix.com/news/Linux-7.5-x86-mm)
 

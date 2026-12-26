@@ -1,3 +1,7 @@
+## 20261225
+- [Phoronix](https://www.phoronix.com/) | [Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus](https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM)
+- [9to5Linux](https://9to5linux.com/) | [DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs](https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs)
+
 ## 20261224
 - [Phoronix](https://www.phoronix.com/) | [67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older](https://www.phoronix.com/news/Linux-7.5-x86-mm)
 - [9to5Linux](https://9to5linux.com/) | [qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes](https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes)

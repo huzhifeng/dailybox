@@ -1,3 +1,6 @@
+## 20261225
+- [GitHub Trending](https://github.com/trending?since=daily) | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
 ## 20261224
 - [GitHub Trending](https://github.com/trending?since=daily) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
