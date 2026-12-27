@@ -1,3 +1,9 @@
+## 20261226
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-25](https://www.daemonology.net/hn-daily/2026-12-25.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-27 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-27-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-26](https://hacker-podcast.agi.li/episode/2026-12-26)
+- [Hacker News](https://news.ycombinator.com/front) | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://news.ycombinator.com/item?id=51062875)
+
 ## 20261225
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-24](https://www.daemonology.net/hn-daily/2026-12-24.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-26 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-26-HackerNews/)

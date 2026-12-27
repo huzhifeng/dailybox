@@ -1,3 +1,6 @@
+## 20261226
+- [It's FOSS](https://itsfoss.com/) | [8 Open Source Projects That Were Discontinued in 2026](https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26)
+
 ## 20261225
 - [It's FOSS](https://itsfoss.com/) | [From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026](https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026)
 

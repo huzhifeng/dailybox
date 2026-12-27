@@ -1,3 +1,6 @@
+## 20261226
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Helps Optimize Linux Boot Process For Many-Core Systems](https://www.phoronix.com/news/Linux-7.5-Workqueue)
+
 ## 20261225
 - [Phoronix](https://www.phoronix.com/) | [Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus](https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM)
 - [9to5Linux](https://9to5linux.com/) | [DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs](https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs)
