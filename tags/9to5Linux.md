@@ -1,3 +1,6 @@
+## 20261227
+- [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026)
+
 ## 20261225
 - [9to5Linux](https://9to5linux.com/) | [DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs](https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs)
 

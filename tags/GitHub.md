@@ -1,3 +1,6 @@
+## 20261227
+- [GitHub Trending](https://github.com/trending?since=daily) | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+
 ## 20261226
 - [GitHub Trending](https://github.com/trending?since=daily) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 

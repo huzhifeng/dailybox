@@ -1,3 +1,6 @@
+## 20261227
+- [Phoronix](https://www.phoronix.com/) | [Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux](https://www.phoronix.com/review/intel-jay-linux)
+
 ## 20261226
 - [Phoronix](https://www.phoronix.com/) | [Microsoft Helps Optimize Linux Boot Process For Many-Core Systems](https://www.phoronix.com/news/Linux-7.5-Workqueue)
 

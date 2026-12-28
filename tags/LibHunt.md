@@ -1,3 +1,6 @@
+## 20261227
+- [LibHunt](https://www.libhunt.com/) | [nlang](https://www.libhunt.com/r/nlang)
+
 ## 20261225
 - [LibHunt](https://www.libhunt.com/) | [OpenShell](https://www.libhunt.com/r/NVIDIA/OpenShell)
 

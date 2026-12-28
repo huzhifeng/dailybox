@@ -1,3 +1,6 @@
+## 20261227
+- [It's FOSS](https://itsfoss.com/) | [YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server](https://feed.itsfoss.com/link/24361/17577468/yourflix)
+
 ## 20261226
 - [It's FOSS](https://itsfoss.com/) | [8 Open Source Projects That Were Discontinued in 2026](https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26)
 
