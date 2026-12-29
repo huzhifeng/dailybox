@@ -1,3 +1,9 @@
+## 20261228
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-27](https://www.daemonology.net/hn-daily/2026-12-27.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-29 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-29-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-28](https://hacker-podcast.agi.li/episode/2026-12-28)
+- [Hacker News](https://news.ycombinator.com/front) | [Check if Claude Desktop's hidden device check ran on your computer](https://news.ycombinator.com/item?id=51093851)
+
 ## 20261227
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-26](https://www.daemonology.net/hn-daily/2026-12-26.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-28 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-28-HackerNews/)

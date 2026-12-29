@@ -1,3 +1,6 @@
+## 20261228
+- [LibHunt](https://www.libhunt.com/) | [antibluff-engine](https://www.libhunt.com/r/antibluff-engine)
+
 ## 20261227
 - [LibHunt](https://www.libhunt.com/) | [nlang](https://www.libhunt.com/r/nlang)
 

@@ -1,3 +1,6 @@
+## 20261228
+- [Phoronix](https://www.phoronix.com/) | [Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit](https://www.phoronix.com/news/Linux-7.5-Staging)
+
 ## 20261227
 - [Phoronix](https://www.phoronix.com/) | [Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux](https://www.phoronix.com/review/intel-jay-linux)
 

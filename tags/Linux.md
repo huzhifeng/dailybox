@@ -1,3 +1,7 @@
+## 20261228
+- [Phoronix](https://www.phoronix.com/) | [Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit](https://www.phoronix.com/news/Linux-7.5-Staging)
+- [9to5Linux](https://9to5linux.com/) | [Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20](https://9to5linux.com/slackware-based-salix-2026-12-released-with-linux-kernel-6-18-lts-xfce-4-20)
+
 ## 20261227
 - [Phoronix](https://www.phoronix.com/) | [Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux](https://www.phoronix.com/review/intel-jay-linux)
 - [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026)

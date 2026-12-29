@@ -1,3 +1,6 @@
+## 20261228
+- [9to5Linux](https://9to5linux.com/) | [Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20](https://9to5linux.com/slackware-based-salix-2026-12-released-with-linux-kernel-6-18-lts-xfce-4-20)
+
 ## 20261227
 - [9to5Linux](https://9to5linux.com/) | [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026)
 

@@ -1,3 +1,6 @@
+## 20261228
+- [It's FOSS](https://itsfoss.com/) | [I Made Kitty Terminal Behave Like Guake and Quake](https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal)
+
 ## 20261227
 - [It's FOSS](https://itsfoss.com/) | [YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server](https://feed.itsfoss.com/link/24361/17577468/yourflix)
 
