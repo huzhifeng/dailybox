@@ -1,3 +1,6 @@
+## 20261229
+- [It's FOSS](https://itsfoss.com/) | [13 Best FOSS Linux Apps I Came Across in 2026](https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026)
+
 ## 20261228
 - [It's FOSS](https://itsfoss.com/) | [I Made Kitty Terminal Behave Like Guake and Quake](https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal)
 

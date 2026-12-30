@@ -1,3 +1,7 @@
+## 20261229
+- [Phoronix](https://www.phoronix.com/) | [NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026](https://www.phoronix.com/review/linux-graphics-eoy2026)
+- [9to5Linux](https://9to5linux.com/) | [OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources](https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources)
+
 ## 20261228
 - [Phoronix](https://www.phoronix.com/) | [Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit](https://www.phoronix.com/news/Linux-7.5-Staging)
 - [9to5Linux](https://9to5linux.com/) | [Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20](https://9to5linux.com/slackware-based-salix-2026-12-released-with-linux-kernel-6-18-lts-xfce-4-20)

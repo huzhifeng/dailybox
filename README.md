@@ -1,33 +1,33 @@
-# Daily Box 20261228
+# Daily Box 20261229
 
 ## 开源
-- [It's FOSS](https://itsfoss.com/) | [I Made Kitty Terminal Behave Like Guake and Quake](https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal)
+- [It's FOSS](https://itsfoss.com/) | [13 Best FOSS Linux Apps I Came Across in 2026](https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026)
 
 ## 产品
-- [GitHub Trending](https://github.com/trending?since=daily) | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-- [LibHunt](https://www.libhunt.com/) | [antibluff-engine](https://www.libhunt.com/r/antibluff-engine)
+- [GitHub Trending](https://github.com/trending?since=daily) | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
 ## 资讯
-- [Phoronix](https://www.phoronix.com/) | [Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit](https://www.phoronix.com/news/Linux-7.5-Staging)
-- [9to5Linux](https://9to5linux.com/) | [Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20](https://9to5linux.com/slackware-based-salix-2026-12-released-with-linux-kernel-6-18-lts-xfce-4-20)
-- [每日环球视野](https://idai.ly/) | [December 28, 2026](http://m.idai.ly/se/a193iG?1798416000)
-- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-27](https://www.daemonology.net/hn-daily/2026-12-27.html)
-- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-29 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-29-HackerNews/)
-- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-28](https://hacker-podcast.agi.li/episode/2026-12-28)
-- [Hacker News](https://news.ycombinator.com/front) | [Check if Claude Desktop's hidden device check ran on your computer](https://news.ycombinator.com/item?id=51093851)
+- [Phoronix](https://www.phoronix.com/) | [NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026](https://www.phoronix.com/review/linux-graphics-eoy2026)
+- [9to5Linux](https://9to5linux.com/) | [OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources](https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources)
+- [每日环球视野](https://idai.ly/) | [December 29, 2026](http://m.idai.ly/se/a193iG?1798502400)
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-28](https://www.daemonology.net/hn-daily/2026-12-28.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2026-12-30 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-30-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-24](https://hacker-podcast.agi.li/episode/2026-12-24)
+- [Hacker News](https://news.ycombinator.com/front) | [Why is everyone making the same game?](https://news.ycombinator.com/item?id=51110905)
+
+## 漫游
+- [博友圈](https://www.boyouquan.com/home) | [nocoding.life：软件为谁而造](https://www.boyouquan.com/go?from=feed&link=https%3A%2F%2Fnocoding.life%2Farchives%2Fwho-is-software-for)
 
 ## 日报
-- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017)
-- [极客早知道](https://www.geekpark.net/column/74) | [DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元](https://www.geekpark.net/news/376058)
-- [晚点早知道](https://www.latepost.com/news/index?proma=3) | [胜宏投入的产线设备，要赚几代芯片的钱？](https://www.latepost.com/news/dj_detail?id=3882)
+- [爱范儿早报](https://www.ifanr.com/category/ifanrnews) | [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285)
+- [极客早知道](https://www.geekpark.net/column/74) | [Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」](https://www.geekpark.net/news/376122)
 
 ## 语录
-- "我喜欢猪，狗崇拜人类，猫鄙视人类，猪对我们一视同仁。" - 温斯顿·丘吉尔 《温斯顿·丘吉尔》
-- "西北望乡何处是，东南见月几回圆。" - 白居易 《八月十五日夜湓亭望月》
-- "A brand for a company is like a reputation for a person. You earn reputation by trying to do hard things well." - Jeff Bezos
+- "十二楼中尽晓妆，望仙楼上望君王。" - 薛逢 《宫词》
+- "Imagination disposes of everything; it creates beauty, justice, and happiness, which are everything in this world." - Blaise Pascal
 
 ## 更多
-- [前一天](archives/daily-box-20261227.md)
-- [后一天](archives/daily-box-20261229.md)
+- [前一天](archives/daily-box-20261228.md)
+- [后一天](archives/daily-box-20261230.md)
 
 EOF

@@ -1,3 +1,6 @@
+## 20261229
+- [Phoronix](https://www.phoronix.com/) | [NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026](https://www.phoronix.com/review/linux-graphics-eoy2026)
+
 ## 20261228
 - [Phoronix](https://www.phoronix.com/) | [Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit](https://www.phoronix.com/news/Linux-7.5-Staging)
 
