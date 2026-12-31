@@ -1,3 +1,6 @@
+## 20261230
+- [9to5Linux](https://9to5linux.com/) | [LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29](https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29)
+
 ## 20261229
 - [9to5Linux](https://9to5linux.com/) | [OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources](https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources)
 

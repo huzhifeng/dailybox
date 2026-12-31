@@ -1,3 +1,6 @@
+## 20261230
+- [LibHunt](https://www.libhunt.com/) | [claude-risk-control-report](https://www.libhunt.com/r/claude-risk-control-report)
+
 ## 20261228
 - [LibHunt](https://www.libhunt.com/) | [antibluff-engine](https://www.libhunt.com/r/antibluff-engine)
 

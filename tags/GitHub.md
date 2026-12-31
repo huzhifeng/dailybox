@@ -1,3 +1,6 @@
+## 20261230
+- [GitHub Trending](https://github.com/trending?since=daily) | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+
 ## 20261229
 - [GitHub Trending](https://github.com/trending?since=daily) | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 

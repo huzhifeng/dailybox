@@ -1,3 +1,6 @@
+## 20261230
+- [Phoronix](https://www.phoronix.com/) | [EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option](https://www.phoronix.com/news/EndeavourOS-Triton)
+
 ## 20261229
 - [Phoronix](https://www.phoronix.com/) | [NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026](https://www.phoronix.com/review/linux-graphics-eoy2026)
 

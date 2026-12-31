@@ -1,3 +1,6 @@
+## 20261230
+- [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #16: Small Enough to Keep](https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16)
+
 ## 20261229
 - [It's FOSS](https://itsfoss.com/) | [13 Best FOSS Linux Apps I Came Across in 2026](https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026)
 
