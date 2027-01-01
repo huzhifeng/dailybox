@@ -1,3 +1,6 @@
+## 20261231
+- [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application](https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53)
+
 ## 20261230
 - [It's FOSS](https://itsfoss.com/) | [Local AI Weekly #16: Small Enough to Keep](https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16)
 

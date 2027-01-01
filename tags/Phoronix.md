@@ -1,3 +1,6 @@
+## 20261231
+- [Phoronix](https://www.phoronix.com/) | [Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year](https://www.phoronix.com/review/intel-arc-battlemage-linux-2026)
+
 ## 20261230
 - [Phoronix](https://www.phoronix.com/) | [EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option](https://www.phoronix.com/news/EndeavourOS-Triton)
 

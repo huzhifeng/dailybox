@@ -1,3 +1,7 @@
+## 20261231
+- [Phoronix](https://www.phoronix.com/) | [Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year](https://www.phoronix.com/review/intel-arc-battlemage-linux-2026)
+- [9to5Linux](https://9to5linux.com/) | [Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8](https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8)
+
 ## 20261230
 - [Phoronix](https://www.phoronix.com/) | [EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option](https://www.phoronix.com/news/EndeavourOS-Triton)
 - [9to5Linux](https://9to5linux.com/) | [LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29](https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29)
