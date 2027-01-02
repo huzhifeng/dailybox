@@ -1,3 +1,9 @@
+## 20270101
+- [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-31](https://www.daemonology.net/hn-daily/2026-12-31.html)
+- [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2027-01-02 Hacker News Top Stories](https://supertechfans.com/cn/post/2027-01-02-HackerNews/)
+- [Hacker News 每日播报](https://hacker-news.agi.li/) | [Agili 的 Hacker Podcast 2026-12-30](https://hacker-podcast.agi.li/episode/2026-12-30)
+- [Hacker News](https://news.ycombinator.com/front) | [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
+
 ## 20261231
 - [Hacker News Daily](https://www.daemonology.net/hn-daily/) | [Daily Hacker News for 2026-12-30](https://www.daemonology.net/hn-daily/2026-12-30.html)
 - [HackerNews 每日摘要](https://www.supertechfans.com/cn) | [2027-01-01 Hacker News Top Stories](https://supertechfans.com/cn/post/2027-01-01-HackerNews/)

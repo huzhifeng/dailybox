@@ -1,3 +1,6 @@
+## 20270101
+- [GitHub Trending](https://github.com/trending?since=daily) | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+
 ## 20261231
 - [GitHub Trending](https://github.com/trending?since=daily) | [cursor/plugins](https://github.com/cursor/plugins)
 

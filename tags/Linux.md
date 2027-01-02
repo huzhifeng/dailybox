@@ -1,3 +1,7 @@
+## 20270101
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team](https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux)
+- [9to5Linux](https://9to5linux.com/) | [Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader](https://9to5linux.com/calibre-9-22-open-source-e-book-manager-adds-support-for-vivlio-light-e-reader)
+
 ## 20261231
 - [Phoronix](https://www.phoronix.com/) | [Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year](https://www.phoronix.com/review/intel-arc-battlemage-linux-2026)
 - [9to5Linux](https://9to5linux.com/) | [Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8](https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8)

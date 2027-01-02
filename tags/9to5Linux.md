@@ -1,3 +1,6 @@
+## 20270101
+- [9to5Linux](https://9to5linux.com/) | [Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader](https://9to5linux.com/calibre-9-22-open-source-e-book-manager-adds-support-for-vivlio-light-e-reader)
+
 ## 20261231
 - [9to5Linux](https://9to5linux.com/) | [Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8](https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8)
 

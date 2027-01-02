@@ -1,3 +1,6 @@
+## 20270101
+- [It's FOSS](https://itsfoss.com/) | [15 Rising Linux Distros to Watch Out For in 2027](https://feed.itsfoss.com/link/24361/17580132/rising-distros-watch-2027)
+
 ## 20261231
 - [It's FOSS](https://itsfoss.com/) | [FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application](https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53)
 

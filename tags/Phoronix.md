@@ -1,3 +1,6 @@
+## 20270101
+- [Phoronix](https://www.phoronix.com/) | [Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team](https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux)
+
 ## 20261231
 - [Phoronix](https://www.phoronix.com/) | [Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year](https://www.phoronix.com/review/intel-arc-battlemage-linux-2026)
 
